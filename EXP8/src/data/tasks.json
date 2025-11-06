@@ -1,0 +1,4 @@
+[
+  { "id": 1, "text": "Complete React assignment", "completed": false },
+  { "id": 2, "text": "Review JavaScript modules", "completed": true }
+]
